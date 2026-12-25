@@ -2,7 +2,8 @@
 
 General LTE experiments on ESP32-S3, based on the upstream
 [NoModem](https://github.com/jonathanmuller/NoModem) project (AGPL-3.0).
-No NoModem code is copied into this repository. Work happens on a fork;
+No NoModem code is copied into this repository. Work happens on the
+fork [MichalMatu/NoModem](https://github.com/MichalMatu/NoModem);
 this directory holds the experiment plan, test notes and measurements.
 
 ## Goal
@@ -48,4 +49,6 @@ Test the whole upstream project first, then adapt. Areas of interest:
 
 ## Status
 
-- Plan recorded 2026-12-25. Fork and hardware test pending.
+- Plan recorded 2026-12-25. Fork created the same day; upstream main
+  at fork time: `9d2c0de44b8a285ef93622aacff0a7deec94aa25`.
+  Hardware test pending.
